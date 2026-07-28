@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>OG_CINEMATIC_HACK_OVERRIDE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ultra-Wide Matrix Code Rain Canvas -->
+    <canvas id="matrix-canvas"></canvas>
+
+    <!-- INITIAL START OVERLAY (Glitch/Hacking Effect Added) -->
+    <div id="start-overlay" class="overlay-screen">
+        <div class="start-box cyber-glitch-box">
+            <h1 class="glitch-text" data-text="[ SYSTEM LOCKED ]">[ SYSTEM LOCKED ]</h1>
+            <p class="sub-hacker-text">&gt; TOUCH SCREEN TO INITIATE SYSTEM OVERRIDE &lt;</p>
+        </div>
+    </div>
+
+    <!-- 1. HACKER BOOT SCREEN -->
+    <div id="boot-screen" class="screen hidden">
+        <div class="hacker-window">
+            <div class="window-header">
+                <span class="status-dot red"></span>
+                <span class="status-dot yellow"></span>
+                <span class="status-dot green"></span>
+                <span class="header-title">ROOT@ULTIMATE-EXPLOIT:~# RUN_PAYLOAD.SH</span>
+            </div>
+
+            <div class="hacker-banner">
+                <h1 class="warning-title">CRITICAL SYSTEM OVERRIDE</h1>
+                <p class="warning-sub">DECRYPTING PRIVATE SECURE VAULT...</p>
+            </div>
+
+            <div class="terminal-body" id="terminal-body"></div>
+
+            <div class="progress-section">
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="status-footer">
+                    <span>OVERRIDING SECURITY...</span>
+                    <span id="percentage">0%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. GIFT BAR SCREEN -->
+    <div id="gift-screen" class="screen hidden">
+        <div class="gift-card">
+            <div class="cyber-badge">[ ACCESS GRANTED ]</div>
+            <h2 class="gift-title">ENCRYPTED PAYLOAD UNLOCKED</h2>
+            <p class="gift-sub">A secret encrypted package has been targeted for JIFNA.</p>
+            
+            <div id="gift-box-btn" class="gift-box-container">
+                <div class="gift-icon">🎁</div>
+                <div class="gift-bar-text">CLICK TO UNLOCK GIFT BAR</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. MAIN CELEBRATION & PHOTO COLLAGE SCREEN -->
+    <div id="main-screen" class="screen hidden">
+        <div class="celebration-card">
+            
+            <!-- CLOSE / EXIT BUTTON -->
+            <button id="exit-btn" class="exit-cyber-btn">✖ CLOSE SYSTEM</button>
+
+            <div class="hacker-code-stream" id="live-code-stream">
+                01001000 01000001 01000011 01001011 01001001 01001110 01000111
+            </div>
+
+            <!-- Canvas Decoding Box -->
+            <div class="cypher-canvas-wrapper">
+                <div id="cypher-multi-matrix"></div>
+            </div>
+
+            <!-- Dynamic Rotating Wishes -->
+            <p class="wishes-dynamic" id="dynamic-wish">
+                [DECRYPTING SYSTEM WISHES...]
+            </p>
+
+            <!-- ANIMATED PHOTO COLLAGE STACK -->
+            <div class="collage-container" id="collage-container">
+                <div class="photo-card card-1"><img src="images/photo1.jpg" alt="Photo 1" onerror="this.src='https://via.placeholder.com/300/00ff00/000000?text=JIFNA+1'"></div>
+                <div class="photo-card card-2"><img src="images/photo2.jpg" alt="Photo 2" onerror="this.src='https://via.placeholder.com/300/00ff00/000000?text=JIFNA+2'"></div>
+                <div class="photo-card card-3"><img src="images/photo3.jpg" alt="Photo 3" onerror="this.src='https://via.placeholder.com/300/00ff00/000000?text=JIFNA+3'"></div>
+            </div>
+
+            <button id="re-celebrate-btn" class="cyber-btn">
+                BOOST PARTY 🎊
+            </button>
+        </div>
+    </div>
+
+    <!-- Local Audio file -->
+    <audio id="bg-music" src="sounds/birthday.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
